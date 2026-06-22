@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linked List Visualization</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="back-btn">← Home</a>
+    <h1>Linked List Visualization</h1>
+  </nav>
+
+  <div class="page-container">
+    <div class="info-box">
+      <h2>Linked List</h2>
+      <p>Linked List stores values in connected nodes.</p>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="listValue" placeholder="Enter value" />
+      <button onclick="insertNode()">Insert End</button>
+      <button onclick="deleteNode()">Delete End</button>
+      <button onclick="searchNode()">Search</button>
+      <button onclick="resetList()">Reset</button>
+    </div>
+
+    <div class="visual-box">
+      <h3>Visualization</h3>
+      <div id="linkedListContainer" class="linkedlist-container"></div>
+    </div>
+
+    <div class="output-box">
+      <h3>Output</h3>
+      <p id="listOutput">No operation performed yet.</p>
+    </div>
+  </div>
+
+  <script src="js/linkedlist.js"></script>
+</body>
+</html>

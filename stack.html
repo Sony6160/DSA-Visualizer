@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stack Visualization</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="back-btn">← Home</a>
+    <h1>Stack Visualization</h1>
+  </nav>
+
+  <div class="page-container">
+    <div class="info-box">
+      <h2>Stack</h2>
+      <p>A Stack follows <strong>LIFO</strong> (Last In First Out).</p>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="stackValue" placeholder="Enter value" />
+      <button onclick="pushStack()">Push</button>
+      <button onclick="popStack()">Pop</button>
+      <button onclick="peekStack()">Peek</button>
+      <button onclick="resetStack()">Reset</button>
+    </div>
+
+    <div class="visual-box">
+      <h3>Visualization</h3>
+      <div id="stackContainer" class="stack-container"></div>
+    </div>
+
+    <div class="output-box">
+      <h3>Output</h3>
+      <p id="stackOutput">No operation performed yet.</p>
+    </div>
+  </div>
+
+  <script src="js/stack.js"></script>
+</body>
+</html>
